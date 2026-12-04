@@ -1,0 +1,11 @@
+# Release Radar local runtime state and temporary HTTP files
+release_radar_state.json
+release_radar_tmp/
+
+# Windows / editor artifacts
+Thumbs.db
+Desktop.ini
+*.log
+*.bak
+*.tmp
+.DS_Store
